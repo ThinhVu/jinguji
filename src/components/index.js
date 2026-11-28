@@ -108,3 +108,18 @@ export {TTimeSpan}
 
 import TTooltip from './TTooltip.vue';
 export {TTooltip}
+
+import TBadge from './TBadge.vue';
+export {TBadge}
+
+import TTag from './TTag.vue';
+export {TTag}
+
+import TAlert from './TAlert.vue';
+export {TAlert}
+
+import TAvatar from './TAvatar.vue';
+export {TAvatar}
+
+import TDivider from './TDivider.vue';
+export {TDivider}

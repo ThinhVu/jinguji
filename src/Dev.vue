@@ -21,6 +21,7 @@ import UncategoryExample from './examples/UncategoryExample.vue';
 import TKeyValueExample from './examples/TKeyValueExample.vue';
 import InputExample from './examples/InputExample.vue';
 import TableExample from './examples/TableExample.vue';
+import EssentialComponentsExample from './examples/EssentialComponentsExample.vue';
 import TSystem from './components/TSystem.vue';
 import TDashboard from "./components/TDashboard.vue";
 
@@ -52,7 +53,8 @@ const sideBarItems = [
       {title: 'Inputs', key: 'input', component: InputExample},
       {title: 'Buttons', key: 'buttons', component: ButtonExample},
       {title: 'Table', key: 'table', component: TableExample},
-      {title: 'Collapse/Expand', key: 'ce', component: CollapsibleSectionExample}
+      {title: 'Collapse/Expand', key: 'ce', component: CollapsibleSectionExample},
+      {title: 'Essential (Alert, Tag, Badge, ...)', key: 'essential', component: EssentialComponentsExample}
     ]
   },
   {
