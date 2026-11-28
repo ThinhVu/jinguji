@@ -22,10 +22,10 @@ const switchStyle = computed(() => {
   }
   return props.modelValue ? {
     ...style,
-    background: '#b0cfff',
+    background: 'var(--bg-active, #b0cfff)',
   } : {
     ...style,
-    background: '#878787',
+    background: 'var(--border-subtle, #878787)',
   }
 })
 const thumbStyle = computed(() => {
@@ -39,11 +39,11 @@ const thumbStyle = computed(() => {
   return props.modelValue ? {
     ...style,
     marginLeft: '19px',
-    background: '#1271FF',
+    background: 'var(--color-primary, #1271FF)',
   } : {
     ...style,
     marginLeft: '2px',
-    background: '#fff',
+    background: 'var(--bg-surface, #fff)',
   }
 })
 </script>

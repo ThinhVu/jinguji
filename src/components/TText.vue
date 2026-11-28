@@ -1,6 +1,6 @@
 <template>
   <div class="t-text rel">
-    <div v-if="label" class="mb-1 fs-s c:#1F2328" style="user-select: none">{{label}}</div>
+    <div v-if="label" class="mb-1 fs-s" style="user-select: none; color: var(--text-secondary, #1F2328)">{{label}}</div>
     <textarea
         v-if="multiLine"
         :value="v"
@@ -16,7 +16,7 @@
         @keydown="handleKeyDown"
         :placeholder="placeholder"
         style="outline: none; height: 32px; user-select: none;" class="t-text-input single-line br-1">
-    <div v-if="v && !label" class="abs bc:#fff c:#888" style="top: -0.7em; left: 4px; padding-left: 4px; padding-right: 4px; font-size: small">
+    <div v-if="v && !label" class="abs" style="top: -0.7em; left: 4px; padding-left: 4px; padding-right: 4px; font-size: small; background-color: var(--bg-base, #fff); color: var(--text-muted, #888)">
       {{placeholder}}
     </div>
   </div>
@@ -62,8 +62,13 @@ const handleKeyDown = debounce((e) => {
 <style scoped>
 .t-text-input {
   padding: 8px;
-  border: 1px solid #d0d7de;
+  background-color: var(--bg-base, #fff);
+  color: var(--text-main, #1f2328);
+  border: 1px solid var(--border-color, #d0d7de);
   box-shadow: inset 0 1px 0 rgba(208,215,222,0.2);
+}
+.t-text-input:focus {
+  border-color: var(--border-focus, #0969da);
 }
 
 .single-line {

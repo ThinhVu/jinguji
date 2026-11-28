@@ -11,8 +11,8 @@ const props = defineProps({
 })
 
 const styles = computed(() => ({
-  'border-top-color': props.color || '#0058e6',
-  'border-right-color': props.color || '#0058e6',
+  'border-top-color': props.color || 'var(--color-primary, #0058e6)',
+  'border-right-color': props.color || 'var(--color-primary, #0058e6)',
   'width': props.size || '20px',
   'height': props.size || '20px',
   'min-width': props.size || '20px',

@@ -21,7 +21,7 @@ function parseIconData(iconData, propsColor) {
   return {
     icon: iconPath.icon,
     size: iconPath.size || '24px',
-    color: iconPath.color || propsColor || '#000'
+    color: iconPath.color || propsColor || 'currentColor'
   }
 }
 
